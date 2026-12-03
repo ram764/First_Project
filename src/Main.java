@@ -14,7 +14,7 @@ public class Main {
 
         System.out.println("Just trying for branching sake");
 
-        System.out.println("\n=== All Accounts ===");
+        System.out.println("\n=== Only a few Accounts ===");
         System.out.println("Adding extra comment");
         bank.showAllAccounts();
     }
