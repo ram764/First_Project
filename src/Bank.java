@@ -7,6 +7,7 @@ public class Bank {
         accounts.add(account);
         System.out.println("Account added successfully!");
     }
+    System.out.println("All Acc's got added successfully!");
 
     public void showAllAccounts() {
         for (Account acc : accounts) {
