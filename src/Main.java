@@ -12,6 +12,8 @@ public class Main {
         acc1.deposit(2000);
         acc2.addInterest();
 
+        System.out.println("Just trying for branching sake");
+
         System.out.println("\n=== All Accounts ===");
         System.out.println("Adding extra comment");
         bank.showAllAccounts();
