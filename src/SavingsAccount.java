@@ -10,5 +10,6 @@ public class SavingsAccount extends Account {
         double interest = balance * interestRate / 100;
         balance += interest;
         System.out.println("Interest added: " + interest);
+        System.out.println("Interest done");
     }
 }
