@@ -13,6 +13,7 @@ public class Main {
         acc2.addInterest();
 
         System.out.println("\n=== All Accounts ===");
+        System.out.println("Adding extra comment");
         bank.showAllAccounts();
     }
 }
