@@ -19,6 +19,8 @@ public class Main {
          System.out.println("Adding second extra comment");
          System.out.println("Adding Third extra comment");
         System.out.println("Adding Fifth-sixth extra comment");
+
+        System.out.println("Making second change");
         bank.showAllAccounts();
     }
 }
