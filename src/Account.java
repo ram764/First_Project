@@ -27,6 +27,7 @@ public class Account {
         System.out.println("Account No: " + accountNumber);
         System.out.println("Holder: " + holderName);
         System.out.println("Balance: " + balance);
+        System.out.println("Adding new line");
         System.out.println("-----------------------");
     }
 }
